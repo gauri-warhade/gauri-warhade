@@ -1,5 +1,5 @@
 
-# Gauri
+# Hi there, I'm Gauri
 
 Electronics and Telecommunication Engineering Student
 
