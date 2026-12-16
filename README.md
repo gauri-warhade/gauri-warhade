@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**gauri-warhade/gauri-warhade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hey, I'm Gauri! 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Electronics & Telecommunication Engineering Student ⚡
+  <br>
+  Into chips, code & everything in between.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 Languages & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,nodejs,express,mongodb,git,github,vscode" />
+</p>
+
+### 🚀 Currently Exploring
+- VLSI & Digital Design
+- Verilog
+- Embedded Systems
+- Machine Learning
+
+### 🌱 Learning one commit at a time.
